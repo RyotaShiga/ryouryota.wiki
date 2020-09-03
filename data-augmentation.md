@@ -1,4 +1,5 @@
-#データを水増しし、それをnumpyにしたものを受け取る\n
+#データを水増しし、それをnumpyにしたものを受け取る
+`
 def augmentate(save_dir, x, y, purpose_num, data_gen):
 
     IMG_SIZE = 60                              
@@ -27,3 +28,4 @@ def augmentate(save_dir, x, y, purpose_num, data_gen):
             break  
             
     return augmetated_x, augmentated_y
+`
