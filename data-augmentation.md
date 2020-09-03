@@ -7,8 +7,7 @@ def augmentate(save_dir, x, y, purpose_num, data_gen):
     repeat_num = purpose_num // BATCH_SIZE
     print(repeat_num)
     i = 0
-#     for batch in data_gen.flow(x, y, batch_size=BATCH_SIZE,
-#                             save_to_dir=save_dir, save_prefix='augumented', save_format='png'):
+
     for batch in data_gen.flow(x, y, batch_size=BATCH_SIZE):
         x_partial = batch[0]
         y_partial = batch[1]
@@ -24,6 +23,6 @@ def augmentate(save_dir, x, y, purpose_num, data_gen):
         time.sleep(1)
         print('i: ', i)
         if i == repeat_num:
-            break  # 停止しないと無限ループ
+            break  
             
     return augmetated_x, augmentated_y
