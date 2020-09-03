@@ -1,3 +1,4 @@
+#データを水増しし、それをnumpyにしたものを受け取る
 def augmentate(save_dir, x, y, purpose_num, data_gen):
 
     IMG_SIZE = 60                              
